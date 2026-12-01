@@ -1,0 +1,7 @@
+item,value
+"noise autocorrelation length (|r|<0.05), points, per spectrum","TE blank: 13; F (Pi-refed, 2.5 h): 13; Graham's salt: 13; S (Pi-starved, 6 h): 14; STMP: 21; STP: 12"
+window length (points),242
+guard interval between windows (points),60
+matched-filter kernel half-width (points),40
+lag-1 correlation of successive window maxima (extended null),"0.046 (95% CI -0.054 to 0.146), N=384"
+interpretation,"windows are non-overlapping and separated by a guard interval exceeding kernel half-width plus noise correlation length; no measurable serial correlation, but full statistical independence is not proven"

@@ -1,0 +1,8 @@
+sample,region_ppm,test,MF_stat,MF_max_ppm,p_extended,p_synthetic,result
+"S (Pi-starved, 6 h)",-20.5 to -23.5,matched filter,7.570634797281124,-22.717169520147934,0.8935064935064935,0.8982542394066914,no signal detected
+TE blank,-20.5 to -23.5,matched filter,7.330093941777255,-20.588981525885714,0.9246753246753247,0.926961376609308,no signal detected
+"F (Pi-refed, 2.5 h)",-4.0 to -10.0,matched filter,9.678671852458478,-5.209111311537185,0.7156398104265402,0.7138853117188092,no signal detected
+"S (Pi-starved, 6 h)",-4.0 to -10.0,matched filter,9.4424972636903,-5.3080967996424135,0.7630331753554502,0.7703961821074161,no signal detected
+Graham's salt,-4.0 to -10.0,matched filter,11.233289817142936,-6.099980704484153,0.3412322274881517,0.33664116354821605,no signal detected
+TE blank,-4.0 to -10.0,matched filter,11.499381055854887,-5.085379451405657,0.2938388625592417,0.28035754867055523,no signal detected
+STP,-13.73 to -14.33,height/sd at preliminary position,,,,,not detected (local max 2.70 sd)

@@ -1,0 +1,11 @@
+null_set,threshold,threshold_value,n_windows,n_exceed,FPR,FPR_CI95_lo,FPR_CI95_hi
+"synthetic noise, held-out half",95% quantile of other half,12.864038216100449,12000,628,0.052333333333333336,0.048416152469682706,0.05646941471824749
+"experimental noise windows, all 6 spectra",decision threshold (synthetic 95%),12.892622237222339,384,15,0.0390625,0.022024987471386506,0.0636099504290347
+"experimental noise windows, all 6 spectra",synthetic 99%,14.55850271038303,384,1,0.0026041666666666665,6.59296181729482e-05,0.014423411930057863
+"experimental noise windows, TE blank",decision threshold (synthetic 95%),12.892622237222339,64,5,0.078125,0.025853840167968125,0.17297832900420762
+"experimental noise windows, F (Pi-refed, 2.5 h)",decision threshold (synthetic 95%),12.892622237222339,64,1,0.015625,0.000395512514050664,0.0840103264343537
+"experimental noise windows, Graham's salt",decision threshold (synthetic 95%),12.892622237222339,64,2,0.03125,0.0038071813818723673,0.10837052222451714
+"experimental noise windows, S (Pi-starved, 6 h)",decision threshold (synthetic 95%),12.892622237222339,64,2,0.03125,0.0038071813818723673,0.10837052222451714
+"experimental noise windows, STMP",decision threshold (synthetic 95%),12.892622237222339,64,2,0.03125,0.0038071813818723673,0.10837052222451714
+"experimental noise windows, STP",decision threshold (synthetic 95%),12.892622237222339,64,3,0.046875,0.009773074954456548,0.13093573724140586
+experimental noise windows (-4..-10 ppm width),terminal-region synthetic 95%,13.602771168946383,210,7,0.03333333333333333,0.013504795566929668,0.06747065288796429

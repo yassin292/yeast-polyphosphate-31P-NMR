@@ -1,0 +1,8 @@
+# Python 3.12.3 (versions used to generate the deposited results)
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+matplotlib==3.9.2
+statsmodels==0.14.4
+python-docx==1.1.2   # only needed to rebuild the Word reports; not used by run_p31_audit.py
+# nmrglue is NOT required: Bruker data are read by the custom NumPy reader in p31lib.py
