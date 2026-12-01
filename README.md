@@ -36,6 +36,8 @@ The check writes `revised/p31_reproducibility_check.csv` (SHA-256 identity, then
 - Error bars in Figure 1C show sensitivity to noise-region selection, not confidence intervals.
 - Detection thresholds are simulation-based spectral thresholds, not validated concentration-based LODs. P-values are spectral, not biological.
 - F is described as consistent with a condensed-phosphate environment. The SOLVENT=D2O parameter and 19F lock describe the instrument configuration, not confirmed sample composition; the pulse angle is not calibrated.
+  
+  **Solvent metadata clarification:** The phosphate reference standards were prepared in Milli-Q water without the addition of D₂O. The D₂O designation recorded in the Bruker acquisition metadata corresponds to the instrument software configuration and should not be interpreted as the experimentally confirmed sample solvent composition.
 
 ## Software note
 nmrglue was not available in the analysis environment. The custom reader in `p31lib.py` was validated against the vendor (TopSpin) processed spectra (correlation >= 0.9995; see Figure S3).
